@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ucapan - Aneesa & Habbil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-decoration">
+        <div class="floral-pattern"></div>
+    </div>
+    
+    <div class="slideshow-container">
+        <div class="header">
+            <h1 class="wedding-title">
+                Aneesa & Habbil
+                <a href="https://kahwinnow.com/aneesaxhabbil" target="_blank" rel="noopener noreferrer" class="heart-link" aria-label="Visit wedding website">
+                    <svg class="heart-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="currentColor"/>
+                    </svg>
+                </a>
+            </h1>
+            <p class="subtitle">Guestbook</p>
+        </div>
+        
+        <div class="slideshow-wrapper">
+            <div class="slide active">
+                <div class="slide-content">
+                    <p class="message" id="message"></p>
+                    <p class="author" id="author"></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button class="nav-btn prev-btn" id="prevBtn" aria-label="Ucapan sebelumnya">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <div class="slide-indicator" id="slideIndicator"></div>
+            <button class="nav-btn next-btn" id="nextBtn" aria-label="Ucapan seterusnya">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>#AneesaXHabbil</p>
+    </div>
+    
+    <script src="data.js"></script>
+    <script src="slideshow.js"></script>
+</body>
+</html>
